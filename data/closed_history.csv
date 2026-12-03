@@ -1,0 +1,281 @@
+region,won,maxStage,amount,reason
+East,false,2,493,Budget
+East,false,1,786,No decision
+East,false,2,749,Budget
+East,false,2,423,No decision
+East,false,1,673,Budget
+East,false,3,289,Budget
+East,false,1,519,Competitor
+East,false,1,199,Timing
+East,false,1,937,No decision
+East,false,1,478,Budget
+East,false,3,401,Budget
+East,false,3,233,Budget
+East,false,4,232,Competitor
+East,true,6,194,
+East,false,1,429,Product gap
+East,false,3,206,Budget
+East,false,2,779,Product gap
+East,false,2,288,Competitor
+East,false,1,267,Budget
+East,true,6,126,
+East,false,2,193,No decision
+East,false,1,325,Timing
+East,false,1,159,Timing
+East,false,2,464,No decision
+East,false,1,560,Product gap
+East,false,2,128,No decision
+East,false,2,108,Budget
+East,false,3,127,No decision
+East,false,6,195,Timing
+East,false,1,119,Competitor
+East,false,1,904,Product gap
+East,false,1,109,No decision
+East,true,6,691,
+East,true,6,427,
+East,false,1,235,Budget
+East,false,1,836,Competitor
+East,false,2,158,Product gap
+East,false,3,122,Product gap
+East,true,6,225,
+East,false,1,267,Product gap
+East,false,5,210,Product gap
+East,false,1,941,Product gap
+East,false,4,115,Competitor
+East,false,1,370,Budget
+East,false,1,668,Budget
+East,false,3,258,Timing
+East,false,2,251,Competitor
+East,false,1,437,Budget
+East,false,3,157,Budget
+East,true,6,587,
+East,false,1,132,Product gap
+East,false,4,210,Timing
+East,false,2,174,Competitor
+East,false,4,313,Product gap
+East,false,1,338,Timing
+East,false,2,303,No decision
+East,false,1,464,Timing
+East,false,1,690,No decision
+East,false,2,208,Product gap
+East,false,5,632,Product gap
+East,false,3,316,Competitor
+East,false,2,935,Competitor
+East,false,1,204,No decision
+East,false,2,312,No decision
+East,false,1,734,Budget
+East,true,6,171,
+East,false,1,159,Budget
+East,false,2,183,Budget
+East,false,1,548,Timing
+East,false,1,325,Budget
+Central,false,1,411,Product gap
+Central,false,1,129,Product gap
+Central,false,1,280,Budget
+Central,false,2,455,Product gap
+Central,false,1,184,Budget
+Central,false,2,95,No decision
+Central,false,2,286,Product gap
+Central,false,4,161,Product gap
+Central,false,5,220,No decision
+Central,false,2,470,Product gap
+Central,false,2,410,Competitor
+Central,false,1,319,No decision
+Central,false,1,595,Budget
+Central,false,1,242,Timing
+Central,false,1,343,No decision
+Central,false,2,96,Product gap
+Central,false,3,503,Competitor
+Central,false,2,405,Product gap
+Central,false,1,370,Timing
+Central,false,1,106,Competitor
+Central,false,1,167,Product gap
+Central,false,1,118,No decision
+Central,false,2,392,Timing
+Central,true,6,166,
+Central,false,1,301,Budget
+Central,false,1,181,Product gap
+Central,false,3,760,Timing
+Central,false,1,288,Timing
+Central,false,2,380,Competitor
+Central,false,5,217,Product gap
+Central,false,1,630,Product gap
+Central,false,1,466,Competitor
+Central,false,1,160,No decision
+Central,false,1,247,Timing
+Central,false,1,336,Product gap
+Central,false,2,561,Competitor
+Central,false,1,136,No decision
+Central,false,2,543,Timing
+Central,true,6,360,
+Central,false,2,707,Competitor
+Central,true,6,240,
+Central,false,2,178,Product gap
+Central,false,2,90,Product gap
+Central,false,4,153,Budget
+Central,false,1,174,Competitor
+Central,false,2,106,Product gap
+Central,false,2,250,Competitor
+Central,true,6,145,
+Central,false,1,156,No decision
+Central,true,6,294,
+Central,true,6,190,
+Central,true,6,372,
+Central,false,1,288,Competitor
+Central,true,6,473,
+Central,false,3,304,Competitor
+Central,false,1,88,Competitor
+Central,false,4,342,Competitor
+Central,true,6,370,
+Central,false,1,242,No decision
+Central,false,2,487,Product gap
+Central,false,3,431,Competitor
+Central,false,1,133,Competitor
+Central,false,2,618,No decision
+Central,true,6,140,
+Central,false,5,591,Product gap
+Central,false,1,97,Competitor
+Central,false,3,726,No decision
+Central,false,2,167,Competitor
+Central,false,1,313,Competitor
+Central,false,5,231,Competitor
+West,false,3,508,No decision
+West,false,1,213,No decision
+West,false,1,117,Timing
+West,false,1,158,Product gap
+West,false,1,139,No decision
+West,false,1,318,Competitor
+West,false,1,274,No decision
+West,false,3,177,Competitor
+West,false,4,178,No decision
+West,true,6,424,
+West,false,1,377,Budget
+West,false,1,546,No decision
+West,false,1,108,Budget
+West,false,1,353,Timing
+West,false,1,263,Competitor
+West,false,1,101,No decision
+West,false,1,177,Product gap
+West,false,6,334,No decision
+West,false,5,97,Product gap
+West,false,2,382,Budget
+West,false,3,232,Timing
+West,false,2,636,Competitor
+West,false,1,195,No decision
+West,false,1,181,No decision
+West,false,2,263,Budget
+West,false,1,553,No decision
+West,false,1,728,Product gap
+West,false,1,666,Competitor
+West,false,1,405,Budget
+West,false,2,350,Product gap
+West,false,3,248,Budget
+West,false,2,517,Budget
+West,false,2,105,No decision
+West,false,2,264,Budget
+West,false,4,250,Competitor
+West,false,1,450,Timing
+West,false,6,314,Budget
+West,false,1,123,No decision
+West,false,1,788,No decision
+West,false,4,212,Competitor
+West,false,1,432,No decision
+West,false,4,232,Competitor
+West,false,1,234,Budget
+West,false,1,681,No decision
+West,false,1,388,Product gap
+West,false,2,96,Timing
+West,true,6,831,
+West,false,1,219,No decision
+West,false,4,681,Timing
+West,false,1,251,No decision
+West,false,3,382,Budget
+West,false,2,266,Budget
+West,false,1,242,Budget
+West,false,1,113,No decision
+West,true,6,431,
+West,false,1,271,Competitor
+West,false,1,304,Product gap
+West,false,1,496,Budget
+West,false,1,484,Timing
+West,false,1,1068,No decision
+West,false,1,174,Competitor
+West,false,1,379,No decision
+West,true,6,362,
+West,false,5,99,No decision
+West,false,2,218,Timing
+West,false,1,136,Product gap
+West,false,1,785,Budget
+West,false,1,142,No decision
+West,false,2,121,Budget
+West,false,1,478,Product gap
+Financial Services,false,4,1072,Product gap
+Financial Services,false,1,600,Budget
+Financial Services,false,2,253,Timing
+Financial Services,false,1,349,Timing
+Financial Services,false,2,491,Budget
+Financial Services,false,3,801,Product gap
+Financial Services,false,1,1680,No decision
+Financial Services,false,3,176,Budget
+Financial Services,true,6,163,
+Financial Services,false,6,1705,Budget
+Financial Services,false,2,290,Product gap
+Financial Services,false,1,1170,Budget
+Financial Services,false,1,889,Product gap
+Financial Services,false,2,194,No decision
+Financial Services,false,2,325,Competitor
+Financial Services,false,1,405,Product gap
+Financial Services,false,1,1032,Budget
+Financial Services,false,3,171,Competitor
+Financial Services,false,2,193,Budget
+Financial Services,true,6,949,
+Financial Services,false,1,509,Budget
+Financial Services,false,2,1831,Timing
+Financial Services,false,3,614,No decision
+Financial Services,false,1,504,No decision
+Financial Services,false,2,1309,No decision
+Financial Services,false,3,437,Product gap
+Financial Services,false,1,1249,Timing
+Financial Services,false,1,1311,Competitor
+Financial Services,false,4,605,No decision
+Financial Services,false,1,1166,No decision
+Financial Services,false,1,234,Competitor
+Financial Services,false,1,1716,Competitor
+Financial Services,true,6,298,
+Financial Services,false,2,192,Product gap
+Financial Services,false,1,154,No decision
+Financial Services,false,1,257,Product gap
+Financial Services,false,1,152,Timing
+Financial Services,false,2,243,Budget
+Financial Services,true,6,244,
+Financial Services,false,1,491,Competitor
+Financial Services,false,1,793,Timing
+Financial Services,false,3,176,Competitor
+Financial Services,false,5,1796,Timing
+Financial Services,false,1,1175,Budget
+Financial Services,false,2,543,No decision
+Financial Services,false,2,199,Timing
+Financial Services,false,1,406,No decision
+Financial Services,false,2,991,No decision
+Financial Services,false,1,1417,No decision
+Financial Services,false,4,378,Product gap
+Financial Services,false,1,258,Competitor
+Financial Services,false,3,623,Timing
+Financial Services,false,1,242,Product gap
+Financial Services,false,3,1231,Product gap
+Financial Services,true,6,1318,
+Financial Services,false,1,324,Product gap
+Financial Services,false,1,1233,Product gap
+Financial Services,false,1,902,No decision
+Financial Services,false,4,631,No decision
+Financial Services,true,6,594,
+Financial Services,false,1,185,No decision
+Financial Services,true,6,1115,
+Financial Services,false,2,328,Product gap
+Financial Services,false,1,457,Budget
+Financial Services,false,3,852,Product gap
+Financial Services,false,1,175,Timing
+Financial Services,false,1,769,Budget
+Financial Services,false,1,163,No decision
+Financial Services,false,1,182,Timing
+Financial Services,false,1,931,Product gap

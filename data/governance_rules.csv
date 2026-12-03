@@ -1,0 +1,15 @@
+rule,value
+quotaPerRep,2400
+coverageTarget,3
+coverageAmber,2.5
+nextQtrTarget,2
+bookedBySnapshot,0.38
+paceGreen,0.95
+paceAmber,0.8
+hygieneGreen,0.1
+hygieneAmber,0.2
+staleDays,21
+maxPushes,2
+haircut,0.5
+bestCaseUpside,0.35
+slipFlaggedCommit,0

@@ -1,0 +1,13 @@
+{
+  "name": "majors-revenue-governance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Revenue governance cockpit for a fictional enterprise sales team: coverage, win/loss, attainment, a governed forecast and a pipeline hygiene inspection list. All data is synthetic.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "license": "MIT",
+  "author": "Stuart Chuang"
+}

@@ -1,0 +1,290 @@
+id,account,rep,region,stage,amount,closeWeek,category,pushes,nextStep,lastActivityDays
+D-0001,Harbor Capital,E1,East,1,400,21,Pipeline,0,true,16
+D-0002,Crescent Capital,E1,East,3,1348,10,Best Case,0,true,4
+D-0003,Lakeside Retail,E1,East,5,1070,15,Pipeline,0,true,14
+D-0004,Pioneer Energy,E1,East,6,966,10,Commit,0,true,1
+D-0005,Cedar Retail,E1,East,3,640,10,Best Case,1,true,11
+D-0006,Beacon Telecom,E1,East,4,334,4,Best Case,1,false,25
+D-0007,Bluewater Energy,E1,East,5,775,10,Best Case,0,true,11
+D-0008,Bluewater Health,E1,East,6,487,11,Commit,0,true,3
+D-0009,Granite Pharma,E1,East,3,1221,13,Best Case,0,true,8
+D-0010,Pioneer Health,E1,East,1,578,14,Pipeline,1,true,10
+D-0011,Crescent Media,E1,East,1,701,6,Pipeline,1,false,23
+D-0012,Lakeside Energy,E1,East,1,279,15,Pipeline,0,true,10
+D-0013,Keystone Telecom,E1,East,5,463,21,Pipeline,0,true,13
+D-0014,Redline Energy,E1,East,1,127,25,Pipeline,0,true,5
+D-0015,Atlas Bank,E2,East,6,1106,9,Commit,0,true,15
+D-0016,Bluewater Bank,E2,East,5,146,23,Pipeline,0,true,15
+D-0017,Bluewater Logistics,E2,East,5,219,8,Best Case,0,true,9
+D-0018,Cedar Motors,E2,East,2,598,15,Pipeline,0,true,8
+D-0019,Pioneer Retail,E2,East,1,946,26,Pipeline,2,true,44
+D-0020,Cedar Systems,E2,East,1,327,13,Pipeline,0,true,3
+D-0021,Crescent Capital,E2,East,2,534,8,Pipeline,0,true,10
+D-0022,Beacon Foods,E2,East,2,674,14,Pipeline,0,true,15
+D-0023,Meridian Health,E2,East,1,249,21,Pipeline,0,true,5
+D-0024,Harbor Capital,E2,East,4,479,9,Pipeline,1,true,6
+D-0025,Redline Telecom,E2,East,1,300,26,Pipeline,0,false,10
+D-0026,Bluewater Health,E2,East,1,632,18,Pipeline,0,true,14
+D-0027,Keystone Logistics,E2,East,3,158,19,Pipeline,1,true,14
+D-0028,Bluewater Retail,E2,East,5,411,10,Commit,0,true,8
+D-0029,Cedar Health,E2,East,2,123,13,Pipeline,0,true,12
+D-0030,Keystone Telecom,E3,East,6,400,8,Commit,0,true,9
+D-0031,Pioneer Media,E3,East,2,885,24,Pipeline,0,true,12
+D-0032,Northstar Telecom,E3,East,1,276,14,Pipeline,0,true,4
+D-0033,Ironwood Systems,E3,East,1,199,9,Pipeline,0,true,13
+D-0034,Crescent Capital,E3,East,4,1215,21,Pipeline,1,true,4
+D-0035,Atlas Airlines,E3,East,2,657,13,Pipeline,0,true,6
+D-0036,Crescent Airlines,E3,East,2,855,13,Pipeline,0,true,12
+D-0037,Crescent Retail,E3,East,4,685,10,Best Case,0,true,8
+D-0038,Redline Pharma,E3,East,4,750,19,Pipeline,1,true,32
+D-0039,Silverpine Health,E3,East,3,166,25,Pipeline,0,true,1
+D-0040,Cedar Health,E3,East,4,1023,13,Commit,0,true,5
+D-0041,Crescent Energy,E3,East,5,520,18,Pipeline,0,true,1
+D-0042,Redline Energy,E3,East,4,468,15,Pipeline,0,true,8
+D-0043,Pioneer Airlines,E3,East,2,285,14,Pipeline,0,true,7
+D-0044,Crescent Telecom,E3,East,3,998,9,Best Case,1,true,12
+D-0045,Northstar Media,E3,East,5,155,15,Pipeline,0,true,9
+D-0046,Harbor Media,E4,East,2,1245,24,Pipeline,0,true,4
+D-0047,Granite Media,E4,East,1,476,4,Pipeline,1,true,42
+D-0048,Northstar Systems,E4,East,2,359,10,Pipeline,0,true,10
+D-0049,Keystone Foods,E4,East,2,1423,17,Pipeline,0,true,6
+D-0050,Cedar Media,E4,East,1,518,9,Pipeline,0,true,12
+D-0051,Summit Systems,E4,East,1,245,21,Pipeline,0,true,15
+D-0052,Crescent Capital,E4,East,4,456,9,Pipeline,0,true,7
+D-0053,Granite Motors,E4,East,1,1207,26,Pipeline,0,true,13
+D-0054,Crescent Insurance,E4,East,1,178,21,Pipeline,0,true,11
+D-0055,Granite Airlines,E4,East,5,133,8,Commit,0,true,16
+D-0056,Atlas Bank,E4,East,2,608,25,Pipeline,0,true,7
+D-0057,Northstar Airlines,E5,East,4,740,11,Best Case,0,true,11
+D-0058,Redline Energy,E5,East,3,561,14,Pipeline,1,true,12
+D-0059,Atlas Capital,E5,East,5,1162,9,Commit,0,true,8
+D-0060,Pioneer Telecom,E5,East,5,916,26,Pipeline,0,true,4
+D-0061,Silverpine Capital,E5,East,4,159,20,Pipeline,0,true,6
+D-0062,Silverpine Bank,E5,East,4,1061,12,Best Case,0,true,4
+D-0063,Silverpine Insurance,E5,East,5,121,9,Best Case,2,true,33
+D-0064,Beacon Motors,E5,East,1,865,24,Pipeline,0,true,6
+D-0065,Pioneer Energy,E5,East,2,695,9,Pipeline,0,true,7
+D-0066,Ironwood Health,E5,East,2,124,15,Pipeline,0,false,13
+D-0067,Beacon Airlines,E5,East,6,1359,13,Best Case,0,true,5
+D-0068,Bluewater Logistics,E5,East,6,304,10,Best Case,0,true,10
+D-0069,Northstar Media,E5,East,1,129,17,Pipeline,0,true,13
+D-0070,Cedar Insurance,E5,East,4,380,26,Pipeline,0,true,16
+D-0071,Pioneer Systems,E5,East,2,583,25,Pipeline,0,true,1
+D-0072,Keystone Airlines,E5,East,5,330,9,Commit,0,true,4
+D-0073,Bluewater Systems,E5,East,4,679,10,Best Case,0,true,7
+D-0074,Keystone Foods,E6,East,1,130,8,Pipeline,1,true,8
+D-0075,Crescent Pharma,E6,East,5,391,5,Commit,2,true,33
+D-0076,Pioneer Health,E6,East,4,399,16,Pipeline,1,true,12
+D-0077,Meridian Capital,E6,East,5,400,15,Pipeline,0,true,8
+D-0078,Northstar Capital,E6,East,3,1098,17,Pipeline,0,true,12
+D-0079,Bluewater Systems,E6,East,2,833,15,Pipeline,1,true,2
+D-0080,Granite Pharma,E6,East,3,521,24,Pipeline,0,true,16
+D-0081,Cedar Foods,E6,East,2,304,11,Pipeline,0,true,5
+D-0082,Crescent Telecom,E6,East,4,943,9,Pipeline,0,true,15
+D-0083,Pioneer Airlines,E6,East,4,346,11,Best Case,0,true,14
+D-0084,Cedar Capital,E6,East,3,432,9,Pipeline,1,true,7
+D-0085,Silverpine Foods,E6,East,4,517,20,Pipeline,0,true,5
+D-0086,Beacon Retail,E6,East,2,159,9,Pipeline,1,false,11
+D-0087,Cedar Media,E6,East,5,297,9,Commit,0,false,5
+D-0088,Northstar Motors,C1,Central,1,442,14,Pipeline,0,true,12
+D-0089,Ironwood Pharma,C1,Central,3,709,8,Best Case,1,true,3
+D-0090,Beacon Health,C1,Central,5,124,13,Commit,0,true,13
+D-0091,Crescent Logistics,C1,Central,6,222,12,Best Case,0,true,2
+D-0092,Crescent Capital,C1,Central,2,225,9,Pipeline,0,true,12
+D-0093,Redline Foods,C1,Central,1,881,20,Pipeline,0,true,4
+D-0094,Cedar Capital,C1,Central,3,341,11,Best Case,0,true,11
+D-0095,Northstar Foods,C1,Central,1,262,20,Pipeline,0,true,4
+D-0096,Harbor Retail,C1,Central,2,446,8,Pipeline,0,true,12
+D-0097,Granite Retail,C1,Central,1,198,8,Pipeline,0,true,6
+D-0098,Northstar Systems,C1,Central,1,721,13,Pipeline,0,false,8
+D-0099,Crescent Insurance,C1,Central,2,180,16,Pipeline,0,true,10
+D-0100,Harbor Energy,C2,Central,2,278,21,Pipeline,0,true,15
+D-0101,Lakeside Bank,C2,Central,1,383,12,Pipeline,0,true,2
+D-0102,Northstar Airlines,C2,Central,3,123,11,Pipeline,0,true,4
+D-0103,Summit Telecom,C2,Central,4,292,9,Best Case,0,true,10
+D-0104,Cedar Airlines,C2,Central,3,214,16,Pipeline,0,true,15
+D-0105,Meridian Capital,C2,Central,4,298,20,Pipeline,1,true,7
+D-0106,Ironwood Systems,C2,Central,3,296,25,Pipeline,0,true,7
+D-0107,Atlas Telecom,C2,Central,2,548,4,Pipeline,2,false,17
+D-0108,Lakeside Motors,C2,Central,3,112,6,Commit,1,false,31
+D-0109,Summit Airlines,C3,Central,5,249,8,Commit,0,true,15
+D-0110,Harbor Bank,C3,Central,5,326,12,Best Case,0,true,1
+D-0111,Summit Pharma,C3,Central,2,149,23,Pipeline,0,true,7
+D-0112,Crescent Telecom,C3,Central,2,388,14,Pipeline,1,true,14
+D-0113,Cedar Health,C3,Central,3,163,10,Pipeline,0,true,4
+D-0114,Meridian Systems,C3,Central,2,634,10,Pipeline,1,true,16
+D-0115,Granite Health,C3,Central,1,369,17,Pipeline,0,true,10
+D-0116,Crescent Foods,C3,Central,2,1020,13,Pipeline,0,true,3
+D-0117,Silverpine Airlines,C3,Central,1,246,18,Pipeline,0,true,3
+D-0118,Atlas Health,C3,Central,3,400,10,Pipeline,0,true,16
+D-0119,Redline Pharma,C4,Central,3,940,19,Pipeline,0,true,16
+D-0120,Keystone Media,C4,Central,3,318,19,Pipeline,0,true,5
+D-0121,Crescent Airlines,C4,Central,3,592,9,Pipeline,0,true,14
+D-0122,Atlas Bank,C4,Central,1,285,16,Pipeline,0,true,11
+D-0123,Meridian Retail,C4,Central,4,514,18,Pipeline,0,true,14
+D-0124,Lakeside Retail,C4,Central,3,506,13,Pipeline,0,true,11
+D-0125,Ironwood Energy,C4,Central,2,210,14,Pipeline,0,true,4
+D-0126,Meridian Capital,C4,Central,3,183,24,Pipeline,0,true,2
+D-0127,Northstar Health,C4,Central,3,244,17,Pipeline,1,true,6
+D-0128,Keystone Health,C4,Central,1,523,20,Pipeline,0,true,10
+D-0129,Meridian Logistics,C5,Central,4,587,11,Pipeline,0,true,8
+D-0130,Redline Pharma,C5,Central,1,206,16,Pipeline,1,true,14
+D-0131,Silverpine Pharma,C5,Central,2,1201,12,Pipeline,0,true,14
+D-0132,Summit Capital,C5,Central,3,629,10,Pipeline,0,true,8
+D-0133,Summit Foods,C5,Central,4,553,25,Pipeline,2,false,29
+D-0134,Summit Logistics,C5,Central,4,599,13,Pipeline,0,true,1
+D-0135,Pioneer Airlines,C5,Central,1,171,15,Pipeline,0,true,4
+D-0136,Granite Systems,C5,Central,1,285,19,Pipeline,0,true,3
+D-0137,Granite Systems,C5,Central,6,505,8,Commit,1,true,16
+D-0138,Crescent Airlines,C5,Central,2,284,12,Pipeline,0,true,16
+D-0139,Keystone Airlines,C5,Central,6,182,20,Pipeline,0,true,3
+D-0140,Ironwood Capital,W1,West,3,223,8,Best Case,0,true,8
+D-0141,Lakeside Media,W1,West,5,232,20,Pipeline,0,true,1
+D-0142,Bluewater Telecom,W1,West,2,120,24,Pipeline,0,true,5
+D-0143,Bluewater Logistics,W1,West,3,225,23,Pipeline,0,true,15
+D-0144,Bluewater Energy,W1,West,3,860,21,Pipeline,0,true,7
+D-0145,Granite Bank,W1,West,3,1367,8,Best Case,0,true,9
+D-0146,Lakeside Airlines,W1,West,3,201,18,Pipeline,2,false,24
+D-0147,Atlas Systems,W1,West,5,348,4,Commit,1,true,17
+D-0148,Keystone Pharma,W1,West,5,927,12,Best Case,0,true,7
+D-0149,Northstar Retail,W1,West,6,986,22,Pipeline,3,true,28
+D-0150,Keystone Insurance,W1,West,4,384,21,Pipeline,0,true,2
+D-0151,Lakeside Pharma,W1,West,2,623,15,Pipeline,0,true,5
+D-0152,Silverpine Retail,W1,West,4,637,14,Pipeline,0,true,8
+D-0153,Lakeside Capital,W1,West,6,434,9,Commit,0,false,10
+D-0154,Keystone Systems,W2,West,3,152,18,Pipeline,0,true,16
+D-0155,Northstar Capital,W2,West,2,495,11,Pipeline,0,true,7
+D-0156,Atlas Telecom,W2,West,1,857,14,Pipeline,0,false,5
+D-0157,Redline Systems,W2,West,5,143,12,Commit,0,true,7
+D-0158,Silverpine Media,W2,West,6,179,11,Commit,0,true,13
+D-0159,Northstar Health,W2,West,2,195,18,Pipeline,1,true,7
+D-0160,Beacon Health,W2,West,2,139,26,Pipeline,1,true,39
+D-0161,Beacon Media,W2,West,4,185,13,Pipeline,3,true,23
+D-0162,Crescent Insurance,W2,West,1,1154,21,Pipeline,3,false,19
+D-0163,Keystone Energy,W2,West,4,907,11,Best Case,0,true,16
+D-0164,Meridian Capital,W2,West,2,497,2,Pipeline,1,true,28
+D-0165,Meridian Insurance,W2,West,1,389,10,Pipeline,0,true,8
+D-0166,Bluewater Capital,W2,West,6,123,10,Best Case,0,true,3
+D-0167,Ironwood Logistics,W2,West,4,517,13,Best Case,1,true,8
+D-0168,Pioneer Pharma,W2,West,4,199,8,Best Case,1,true,33
+D-0169,Redline Health,W3,West,3,413,2,Commit,2,false,24
+D-0170,Ironwood Motors,W3,West,2,128,10,Pipeline,1,true,15
+D-0171,Atlas Motors,W3,West,2,333,21,Pipeline,0,true,8
+D-0172,Beacon Energy,W3,West,5,124,20,Pipeline,1,false,28
+D-0173,Cedar Insurance,W3,West,3,439,16,Pipeline,0,true,9
+D-0174,Redline Bank,W3,West,4,399,9,Best Case,0,true,4
+D-0175,Summit Capital,W3,West,1,861,1,Pipeline,1,false,37
+D-0176,Beacon Pharma,W3,West,5,135,11,Best Case,0,true,15
+D-0177,Keystone Bank,W3,West,2,799,22,Pipeline,0,true,1
+D-0178,Ironwood Retail,W3,West,1,732,23,Pipeline,0,true,12
+D-0179,Redline Telecom,W3,West,2,666,9,Pipeline,1,true,9
+D-0180,Crescent Energy,W3,West,4,1196,10,Best Case,1,true,8
+D-0181,Pioneer Telecom,W3,West,4,373,14,Pipeline,0,true,16
+D-0182,Silverpine Bank,W3,West,5,1239,15,Pipeline,0,true,2
+D-0183,Silverpine Health,W4,West,4,367,19,Pipeline,1,true,9
+D-0184,Northstar Pharma,W4,West,1,463,21,Pipeline,1,true,2
+D-0185,Northstar Motors,W4,West,5,347,6,Best Case,2,true,18
+D-0186,Granite Energy,W4,West,3,128,11,Best Case,0,false,3
+D-0187,Lakeside Insurance,W4,West,1,241,22,Pipeline,0,true,15
+D-0188,Silverpine Insurance,W4,West,6,391,2,Commit,2,true,28
+D-0189,Redline Energy,W4,West,4,312,17,Pipeline,0,true,8
+D-0190,Silverpine Airlines,W4,West,1,213,25,Pipeline,0,true,2
+D-0191,Silverpine Systems,W4,West,6,734,13,Best Case,1,false,30
+D-0192,Redline Health,W4,West,1,310,18,Pipeline,0,true,9
+D-0193,Crescent Airlines,W4,West,1,490,25,Pipeline,0,true,10
+D-0194,Beacon Systems,W4,West,2,708,12,Pipeline,0,true,11
+D-0195,Keystone Logistics,W4,West,1,328,1,Pipeline,2,false,36
+D-0196,Atlas Airlines,W4,West,2,137,3,Pipeline,3,true,42
+D-0197,Silverpine Capital,W4,West,5,288,5,Best Case,3,false,39
+D-0198,Bluewater Retail,W4,West,4,333,16,Pipeline,0,true,11
+D-0199,Summit Systems,W5,West,5,685,6,Commit,2,false,23
+D-0200,Redline Airlines,W5,West,4,162,13,Best Case,3,true,44
+D-0201,Northstar Pharma,W5,West,3,508,26,Pipeline,0,true,4
+D-0202,Harbor Retail,W5,West,1,308,20,Pipeline,0,true,14
+D-0203,Lakeside Bank,W5,West,2,135,23,Pipeline,0,true,4
+D-0204,Lakeside Insurance,W5,West,4,205,8,Best Case,0,true,14
+D-0205,Granite Motors,W5,West,3,435,8,Pipeline,0,true,5
+D-0206,Keystone Telecom,W5,West,6,455,12,Commit,0,true,13
+D-0207,Crescent Motors,W5,West,3,717,26,Pipeline,0,true,12
+D-0208,Meridian Retail,W5,West,4,450,23,Pipeline,0,true,15
+D-0209,Atlas Retail,W5,West,3,770,9,Pipeline,1,true,40
+D-0210,Summit Foods,W5,West,3,622,9,Pipeline,1,true,13
+D-0211,Northstar Energy,W5,West,6,639,25,Pipeline,0,true,13
+D-0212,Crescent Bank,W5,West,1,226,16,Pipeline,0,true,8
+D-0213,Lakeside Media,W5,West,2,306,11,Pipeline,1,true,11
+D-0214,Pioneer Capital,W6,West,2,446,12,Pipeline,3,true,16
+D-0215,Northstar Retail,W6,West,2,220,5,Pipeline,3,false,22
+D-0216,Redline Logistics,W6,West,1,436,8,Pipeline,0,true,10
+D-0217,Beacon Foods,W6,West,1,144,15,Pipeline,0,true,10
+D-0218,Pioneer Media,W6,West,2,162,5,Pipeline,2,false,37
+D-0219,Keystone Logistics,W6,West,1,265,22,Pipeline,0,true,16
+D-0220,Keystone Health,W6,West,1,1253,22,Pipeline,1,true,9
+D-0221,Summit Insurance,W6,West,6,691,9,Commit,1,true,23
+D-0222,Cedar Foods,W6,West,3,530,8,Best Case,0,true,13
+D-0223,Redline Motors,W6,West,5,307,11,Commit,0,true,9
+D-0224,Lakeside Bank,W6,West,5,624,12,Best Case,0,true,1
+D-0225,Summit Insurance,W6,West,3,230,14,Pipeline,0,true,6
+D-0226,Silverpine Motors,W6,West,2,1001,9,Pipeline,0,true,2
+D-0227,Pioneer Bank,FS1,Financial Services,2,485,25,Pipeline,0,true,3
+D-0228,Northstar Airlines,FS1,Financial Services,1,444,15,Pipeline,0,true,16
+D-0229,Redline Media,FS1,Financial Services,4,641,10,Best Case,0,true,15
+D-0230,Northstar Foods,FS1,Financial Services,5,287,19,Pipeline,0,true,11
+D-0231,Keystone Telecom,FS1,Financial Services,3,840,25,Pipeline,3,true,19
+D-0232,Silverpine Retail,FS1,Financial Services,2,1387,24,Pipeline,1,true,4
+D-0233,Cedar Pharma,FS1,Financial Services,3,1259,25,Pipeline,0,true,1
+D-0234,Pioneer Energy,FS1,Financial Services,4,923,23,Pipeline,1,true,12
+D-0235,Redline Pharma,FS1,Financial Services,2,477,23,Pipeline,0,true,2
+D-0236,Meridian Telecom,FS1,Financial Services,4,243,4,Best Case,1,false,22
+D-0237,Redline Systems,FS2,Financial Services,1,1457,26,Pipeline,0,true,14
+D-0238,Beacon Logistics,FS2,Financial Services,3,1860,22,Pipeline,0,true,1
+D-0239,Meridian Health,FS2,Financial Services,1,364,26,Pipeline,3,false,36
+D-0240,Ironwood Telecom,FS2,Financial Services,1,397,9,Pipeline,1,false,25
+D-0241,Keystone Telecom,FS2,Financial Services,5,511,9,Commit,0,true,9
+D-0242,Summit Motors,FS2,Financial Services,6,662,26,Pipeline,1,true,8
+D-0243,Ironwood Bank,FS2,Financial Services,1,249,6,Pipeline,2,true,16
+D-0244,Meridian Airlines,FS2,Financial Services,3,363,21,Pipeline,0,true,2
+D-0245,Atlas Bank,FS2,Financial Services,1,552,20,Pipeline,0,true,8
+D-0246,Silverpine Bank,FS2,Financial Services,1,379,12,Pipeline,0,true,13
+D-0247,Atlas Motors,FS2,Financial Services,2,435,12,Pipeline,0,false,12
+D-0248,Meridian Motors,FS2,Financial Services,4,782,12,Best Case,1,false,11
+D-0249,Meridian Motors,FS3,Financial Services,4,1174,13,Best Case,1,true,3
+D-0250,Harbor Foods,FS3,Financial Services,6,242,12,Best Case,1,true,26
+D-0251,Atlas Insurance,FS3,Financial Services,5,268,9,Best Case,0,true,4
+D-0252,Summit Energy,FS3,Financial Services,3,204,12,Pipeline,0,true,13
+D-0253,Granite Pharma,FS3,Financial Services,5,321,11,Commit,0,true,9
+D-0254,Crescent Media,FS3,Financial Services,5,1069,17,Pipeline,0,true,15
+D-0255,Northstar Energy,FS3,Financial Services,2,215,1,Pipeline,2,false,28
+D-0256,Beacon Capital,FS3,Financial Services,1,1338,12,Pipeline,0,true,14
+D-0257,Keystone Insurance,FS3,Financial Services,5,1775,13,Commit,0,true,4
+D-0258,Pioneer Bank,FS3,Financial Services,6,350,9,Best Case,0,true,16
+D-0259,Ironwood Logistics,FS3,Financial Services,3,624,9,Pipeline,0,true,12
+D-0260,Granite Health,FS3,Financial Services,2,249,19,Pipeline,0,true,15
+D-0261,Lakeside Motors,FS3,Financial Services,2,230,19,Pipeline,0,true,8
+D-0262,Bluewater Media,FS3,Financial Services,1,505,16,Pipeline,0,true,10
+D-0263,Harbor Insurance,FS3,Financial Services,3,1376,11,Pipeline,0,true,10
+D-0264,Summit Telecom,FS4,Financial Services,5,1336,21,Pipeline,0,true,7
+D-0265,Crescent Insurance,FS4,Financial Services,5,232,13,Commit,0,true,11
+D-0266,Lakeside Foods,FS4,Financial Services,2,1303,17,Pipeline,0,true,15
+D-0267,Beacon Foods,FS4,Financial Services,1,407,18,Pipeline,0,true,3
+D-0268,Lakeside Bank,FS4,Financial Services,3,251,21,Pipeline,0,true,1
+D-0269,Cedar Retail,FS4,Financial Services,2,373,9,Pipeline,0,true,12
+D-0270,Cedar Systems,FS4,Financial Services,4,1393,9,Commit,0,true,15
+D-0271,Silverpine Health,FS4,Financial Services,4,1407,4,Best Case,3,false,27
+D-0272,Summit Foods,FS4,Financial Services,1,203,13,Pipeline,0,true,16
+D-0273,Redline Retail,FS4,Financial Services,6,759,13,Commit,0,true,3
+D-0274,Northstar Foods,FS4,Financial Services,3,409,25,Pipeline,0,true,6
+D-0275,Beacon Motors,FS4,Financial Services,1,441,6,Pipeline,1,true,34
+D-0276,Crescent Bank,FS4,Financial Services,4,729,12,Best Case,0,true,9
+D-0277,Redline Motors,FS5,Financial Services,2,1504,18,Pipeline,0,true,6
+D-0278,Meridian Health,FS5,Financial Services,3,1155,21,Pipeline,0,true,12
+D-0279,Lakeside Insurance,FS5,Financial Services,2,312,16,Pipeline,1,true,6
+D-0280,Redline Media,FS5,Financial Services,5,745,4,Best Case,1,false,42
+D-0281,Granite Retail,FS5,Financial Services,1,1007,21,Pipeline,0,true,2
+D-0282,Silverpine Energy,FS5,Financial Services,6,634,8,Commit,0,true,5
+D-0283,Beacon Airlines,FS5,Financial Services,4,908,21,Pipeline,1,true,13
+D-0284,Pioneer Telecom,FS5,Financial Services,2,244,18,Pipeline,0,true,3
+D-0285,Granite Airlines,FS5,Financial Services,2,637,4,Pipeline,2,false,26
+D-0286,Silverpine Airlines,FS5,Financial Services,1,317,21,Pipeline,0,true,6
+D-0287,Keystone Retail,FS5,Financial Services,6,268,10,Commit,0,true,10
+D-0288,Northstar Systems,FS5,Financial Services,2,1866,13,Pipeline,0,true,13
+D-0289,Cedar Health,FS5,Financial Services,6,1307,9,Best Case,0,true,8

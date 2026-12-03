@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Majors Revenue Governance Cockpit</title>
+<meta name="description" content="Pipeline coverage, win/loss, attainment, a governed forecast and a pipeline hygiene inspection list for a fictional enterprise sales team. All data is synthetic.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-row">
+    <div class="brand">
+      <h1>Majors Revenue Governance Cockpit</h1>
+      <p class="sub">Alder Data Cloud, US Majors sales. Synthetic data.</p>
+    </div>
+    <div class="controls" role="group" aria-label="View controls">
+      <label class="ctl">Scenario
+        <select id="scenario"></select>
+      </label>
+      <button type="button" id="reset" title="Discard all edits and return to defaults">Reset to defaults</button>
+      <button type="button" id="export" title="Download the region scorecard and inspection list as CSV">Export CSV</button>
+      <button type="button" id="copylink" title="Copy a link that reproduces this view">Copy link</button>
+      <button type="button" id="theme" title="Switch theme" aria-label="Switch theme">Theme: auto</button>
+    </div>
+  </div>
+  <div class="wrap"><div id="kpis" class="kpis" aria-live="polite"></div></div>
+  <nav class="wrap tabs" id="tabs" role="tablist" aria-label="Sections"></nav>
+</header>
+<main id="main" class="wrap">
+  <div id="panel" role="tabpanel" tabindex="-1"></div>
+</main>
+<footer class="wrap foot">
+  <p>All data is synthetic; the company &ldquo;Alder Data Cloud&rdquo; is fictional. View state lives in the URL hash only. No network calls. MIT License. Author: Stuart Chuang.</p>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p class="wrap">This cockpit needs JavaScript (ES modules). Serve the folder with <code>python3 -m http.server</code>.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

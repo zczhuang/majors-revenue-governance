@@ -1,0 +1,23 @@
+rep,region,quotaFactor,closedWon
+E1,East,0.91,1102
+E2,East,0.99,1151
+E3,East,0.92,790
+E4,East,0.96,1049
+E5,East,1.05,804
+E6,East,1.07,790
+C1,Central,0.91,758
+C2,Central,1.09,949
+C3,Central,1.11,1019
+C4,Central,1.03,1264
+C5,Central,1.07,1280
+W1,West,1,1133
+W2,West,1.13,1053
+W3,West,1.04,1054
+W4,West,1.08,804
+W5,West,0.86,919
+W6,West,1.09,983
+FS1,Financial Services,1.07,752
+FS2,Financial Services,1.02,860
+FS3,Financial Services,0.95,788
+FS4,Financial Services,0.86,504
+FS5,Financial Services,0.89,701
